@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../../My Website"
+		},
+		{
+			"path": "../../project"
+		},
+		{
+			"path": "../../rockPaperScissors"
+		},
+		{
+			"path": "../../cinema-duplicate"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Barber's ShopT"
+		},
+		{
+			"path": "../../vuejs_project"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "cinema"
+	}
+}

@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Modern Checkout Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    padding:40px;
+    color:#222;
+}
+
+.navbar{
+    width:100%;
+    background:#fff;
+    padding:20px 40px;
+    border-radius:12px;
+    margin-bottom:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#444;
+    font-weight:500;
+}
+
+.checkout-container{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+    max-width:1400px;
+    margin:auto;
+}
+
+.checkout-form,
+.order-summary{
+    background:#fff;
+    border-radius:14px;
+    padding:30px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.06);
+}
+
+.checkout-title{
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.section-title{
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input,
+select{
+    width:100%;
+    padding:15px;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    font-size:15px;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.payment-method{
+    margin-top:40px;
+}
+
+.payment-option{
+    border:1px solid #dcdcdc;
+    padding:18px;
+    border-radius:10px;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    cursor:pointer;
+}
+
+.payment-option:hover{
+    border-color:#2563eb;
+}
+
+.order-item{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+    padding-bottom:15px;
+    border-bottom:1px solid #eee;
+}
+
+.order-item img{
+    width:60px;
+    height:60px;
+    border-radius:10px;
+}
+
+.product-info{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.summary-total{
+    display:flex;
+    justify-content:space-between;
+    font-size:30px;
+    font-weight:bold;
+    margin-top:25px;
+}
+
+.checkout-btn{
+    width:100%;
+    padding:18px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    border-radius:10px;
+    font-size:18px;
+    margin-top:25px;
+    cursor:pointer;
+}
+
+.checkout-btn:hover{
+    background:#1749b8;
+}
+
+.payment-icons{
+    margin-top:25px;
+    display:flex;
+    gap:20px;
+    font-size:18px;
+    color:#555;
+}
+
+.footer{
+    text-align:center;
+    margin-top:50px;
+    color:#777;
+}
+
+@media(max-width:1000px){
+
+    .checkout-container{
+        grid-template-columns:1fr;
+    }
+
+    .row{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">ShopMart</div>
+
+    <div class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Deals</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<div class="checkout-container">
+
+    <!-- LEFT SIDE -->
+    <div class="checkout-form">
+
+        <h1 class="checkout-title">Checkout</h1>
+
+        <h2 class="section-title">Billing Details</h2>
+
+        <form>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label>First Name</label>
+                    <input type="text" placeholder="John">
+                </div>
+
+                <div class="form-group">
+                    <label>Last Name</label>
+                    <input type="text" placeholder="Doe">
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="+234 800 123 4567">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>Street Address</label>
+                <input type="text" placeholder="12 Admiralty Way">
+            </div>
+
+            <div class="row">
+
+                <div class="form-group">
+                    <label>City</label>
+                    <input type="text" placeholder="Lagos">
+                </div>
+
+                <div class="form-group">
+                    <label>Postal Code</label>
+                    <input type="text" placeholder="100001">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>Country</label>
+
+                <select>
+                    <option>Nigeria</option>
+                    <option>Ghana</option>
+                    <option>Kenya</option>
+                    <option>South Africa</option>
+                </select>
+            </div>
+
+            <!-- PAYMENT -->
+            <div class="payment-method">
+
+                <h2 class="section-title">Payment Method</h2>
+
+                <div class="payment-option">
+                    <input type="radio" name="payment">
+                    <span>Credit / Debit Card</span>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" name="payment">
+                    <span>Bank Transfer</span>
+                </div>
+
+                <div class="payment-option">
+                    <input type="radio" name="payment">
+                    <span>Pay on Delivery</span>
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="order-summary">
+
+        <h2 class="section-title">Order Summary</h2>
+
+        <div class="order-item">
+
+            <div class="product-info">
+                <img src="https://via.placeholder.com/60" alt="">
+                <div>
+                    <h4>Wireless Headphones</h4>
+                    <small>Qty: 1</small>
+                </div>
+            </div>
+
+            <strong>₦25,000</strong>
+
+        </div>
+
+        <div class="order-item">
+
+            <div class="product-info">
+                <img src="https://via.placeholder.com/60" alt="">
+                <div>
+                    <h4>Smart Watch</h4>
+                    <small>Qty: 1</small>
+                </div>
+            </div>
+
+            <strong>₦15,000</strong>
+
+        </div>
+
+        <div class="order-item">
+
+            <div class="product-info">
+                <div>
+                    <h4>Shipping</h4>
+                </div>
+            </div>
+
+            <strong>₦3,000</strong>
+
+        </div>
+
+        <div class="summary-total">
+            <span>Total</span>
+            <span>₦43,000</span>
+        </div>
+
+        <button class="checkout-btn">
+            Complete Purchase
+        </button>
+
+        <div class="payment-icons">
+            <span>VISA</span>
+            <span>MasterCard</span>
+            <span>PayPal</span>
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    © 2026 ShopMart. All rights reserved.
+</div>
+
+</body>
+</html>

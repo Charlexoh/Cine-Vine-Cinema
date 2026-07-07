@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration: none;
+    font-family:'Lucida Sans', 'Lucida Sans Regular',
+    'Lucida Grande', 'Lucida Sans Unicode', 
+    Geneva, Verdana, sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.cinema-image{
+    width: 270px;
+    height: 100px;
+    margin: 10px auto;
+}
+
+.cinema-name{
+        /*background-color: yellow;*/
+        color: black;
+}
+
+.social-media-logos{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.logos{
+    /*background-color: black;*/
+    margin: 10px;
+}
+
+.navgation-bars{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    height: 50px;
+    color: white;
+}
+
+.nav-bars a{
+    color: white;
+    margin: 0 40px 0 40px;
+}
+
+.nav-bars a:hover{
+    border: 2px solid white;
+    padding: 12px 15px 12px 15px;;
+    background-color: white;
+    color: black;
+    /* border-radius: 40px; */
+    margin: 0 40px 0 40px;
+}
+
+.movie-bar{
+    margin-bottom: 200px;
+    background-color: black;
+    color: white;
+}
+
+.movie-header{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    height: 60px;
+    justify-content: end;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.movie-text{
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.checkout-container{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    /* grid-template-rows: 40% 40% 20%; */
+    gap:20px;
+    padding:20px;
+    background-color: black;
+}
+
+.card{
+    background: rgba(20, 19, 19, 0.81);
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(20, 19, 19, 0.81);
+}
+
+.bank-cards{
+    margin-bottom: 20px;
+}
+
+.cards{
+    width: 60px;
+    height: 30px;
+}
+
+.checkbox{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.card h3{
+    background: black;
+    color:white;
+    padding:10px;
+    margin-bottom:15px;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+}
+
+.summary-row{
+    color:red;
+}
+
+.payment-btn{
+    text-align:center;
+    margin:30px;
+}
+
+.payment-btn button{
+    background:black;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    font-size:18px;
+    border-radius:5px;
+}
+
+.payment-btn button:hover{
+    transform:scale(1.1);
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+.newsletter{
+    text-align:center;
+    padding:40px;
+    background:white;
+}
+
+.newsletter input{
+    width:300px;
+}
+
+.newsletter button{
+    background:black;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    height: 44px;
+}
+
+.subscribe:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    transform:scale(0.9);
+}
+
+.footer-section{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    text-align: center;
+    background-color: black;
+    color: white;
+    height:60px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.successful{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+

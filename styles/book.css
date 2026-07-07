@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration: none;
+    font-family:'Lucida Sans', 'Lucida Sans Regular',
+    'Lucida Grande', 'Lucida Sans Unicode', 
+    Geneva, Verdana, sans-serif;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.cinema-image{
+    width: 270px;
+    height: 100px;
+    margin: 10px auto;
+}
+
+.cinema-name{
+        /*background-color: yellow;*/
+        color: black;
+}
+
+.social-media-logos{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.logos{
+    /*background-color: black;*/
+    margin: 10px;
+}
+
+.navgation-bars{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    height: 50px;
+    color: white;
+}
+
+.nav-bars a{
+    color: white;
+    margin: 0 40px 0 40px;
+}
+
+.nav-bars a:hover{
+    border: 2px solid white;
+    padding: 12px 15px 12px 15px;;
+    background-color: white;
+    color: black;
+    /* border-radius: 40px; */
+    margin: 0 40px 0 40px;
+}
+
+.movie-bar{
+    margin-bottom: 200px;
+    background-color: black;
+    color: white;
+}
+
+.movie-header{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    height: 60px;
+    justify-content: end;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.movie-text{
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+}
+
+.book-bar{
+    width: 90%;
+    height: 200px;
+    border: 1px solid #000;
+    margin-left: 70px;
+}
+
+.th{
+    height: 50px;
+}
+
+.book-img{
+    margin-left: 20px;
+    height: 100px;
+    width: 60px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+
+.deletebtn
+{
+    width: 50px;
+    height: 40px;
+    background-color: #ff0000;
+    border: #ff0000;
+    color:#fff;
+    margin-left: 30px;
+}
+
+.center{
+    text-align: center;
+}
+
+.deletebtn:hover{
+    background-color: rgba(20, 19, 19, 0.81);
+    border-radius:12px;
+}
+
+input[type=number]{
+    margin:30px;
+    width:60px;
+    height: 30px;
+}
+
+input[type=text]{
+    width: 250px;
+    height: 30px;
+    margin-bottom: 15px;
+    margin-left: 10px;
+    padding-left: 10px;
+    border: 1px solid #000;
+}
+
+.input[type=text]:hover{
+    background-color: rgba(29, 18, 18, 0.81);
+    color: #fff;
+}
+
+.pcode{
+    margin: 10px;
+}
+
+.book-bar tr:nth-child(odd)
+{
+    background-color: #000;
+    color: white;
+}
+
+.book-bar tr:nth-child(even)
+{
+    background-color: rgba(20, 19, 19, 0.81);
+    color: white;
+}
+
+.footer-section{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    text-align: center;
+    background-color: black;
+    color: white;
+    height:60px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.buy-ticket-btn{
+    width: 100px;
+    height: 50px;
+    background-color: white;
+    border: solid white;
+    color: black;
+    margin: 20px 10px;
+    font-size: 15px;
+}
+
+.buy-ticket-btn:hover{
+        transform:scale(1.1);
+    }

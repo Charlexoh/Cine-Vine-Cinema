@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking page</title>
+
+    <link rel="stylesheet" href="styles/book.css" />
+
+</head>
+<body>
+
+    <!-- Top Bar -->
+ <header class="header">
+        <div>
+           <img  class="cinema-image" src="images/Cinema Logo.png" alt="cinemalogo">
+        </div>
+        <div class="cinema-name">
+            <h1>CINE FLOW</h1>
+        </div>
+        <div class="logos">
+            <img class="social-media-logos" src="images/Black_Ig (2).jpg" alt="facebookLogo">
+            <img class="social-media-logos" src="images/Black_Ig (3).jpg" alt="instagramLogo">
+            <img class="social-media-logos" src="images/Black_Ig (4).jpg" alt="twitterLogo">
+            <img class="social-media-logos" src="images/Black_Ig (5).jpg" alt="linkedIn">
+        </div>
+    </header>
+
+
+<!-- Header -->
+<nav class="navgation-bars">
+        <div class="nav-bars"><a href="index.html">Home</a></div>
+        <div class="nav-bars"><a href="movies.html">Movies</a></div>
+        <div class="nav-bars"><a href="about.html">About</a></div>
+        <div class="nav-bars"><a href="show.html">Showtime</a></div>
+        <div class="nav-bars"><a href="contact.html">Contact Us</a></div>
+    </nav>
+
+<div class="movie-header">
+    <div class="movie-text">
+        <h1>MOVIES BOOKED INFORMATION</h1>
+    </div>
+</div>
+
+    <!-- Product Section -->
+    <div>
+
+        <table class="book-bar">
+
+            <thead class="booked-list">
+                <tr>
+                    <th class="th" colspan="2">Movie Name & Details</th>
+                    <th class="th">Quantity</th>
+                    <th class="th">Price</th>
+                    <th class="th">Total</th>
+                    <th class="th">#</th>
+                </tr>
+            </thead>
+
+            <tbody class="bookbg">
+
+                <tr>
+                    <td>
+                        <img class="book-img"  src="images/call-of-my-life.png" alt="Call of my life" >
+                    </td>
+                    <td>
+                        <h3>Call of my life</h3>
+                        </p>Soluchi is a hopeless romantic recovering from a painful heartbreak caused by her ex-lover While working a regular sift as a call center agent,she takes a routine work call from a magnetic stranger named Eli.</p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="32000">
+                        &#8358;32,000
+                    </td>
+                    <td class="total center">
+                        &#8358;32,000 
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this)">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img class="book-img"  src="images/ajosepo.png" alt="Ajosepo" >
+                    </td>
+                    <td>
+                        <h3>Ajosepo</h3>
+                        </p>The couple faces an immediate crisis when a staggering ₦30 million meant for their wedding budget mysteriously vanishes, alongside their wedding planner. </p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="40000">
+                        &#8358;40,000
+                    </td>
+                    <td class="total center">
+                        &#8358;40,000 
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this)">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img class="book-img"  src="images/iweala.png" alt="Iwe Ala" >
+                    </td>
+                    <td>
+                        <h3>Iwe Ala</h3>
+                        </p>It follows a master tailor who faces a reputation crisis when his staff abandons him with unfinished clothes just before the grand Ojude Oba festival</p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="36000">
+                        &#8358;36,000
+                    </td>
+                    <td class="total center">
+                        &#8358;36,000 
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this)">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img class="book-img"  src="images/kalakiri.png" alt="Kalakiri" >
+                    </td>
+                    <td>
+                        <h3>Kalakiri</h3>
+                        </p>Soluchi is a hopeless romantic recovering from a painful heartbreak caused by her ex-lover While working a regular sift as a call center agent,she takes a routine work call from a magnetic stranger named Eli.</p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="44560">
+                        &#8358;44,560
+                    </td>
+                    <td class="total center">
+                        &#8358;44,560
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this)">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img class="book-img"  src="images/blood-debt.png" alt="Blood Debt">
+                    </td>
+                    <td>
+                        <h3>Blood Debt</h3>
+                        </p>The story unfolds during a tense election season in Abuja, Nigeria. The city is rocked by a series of brutal, high-profile murders targeting elite corrupt politicians and public figures.</p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="48000">
+                        &#8358;48,000
+                    </td>
+                    <td class="total center">
+                        &#8358;48,000
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this);">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <img class="book-img" src="images/BehindTheScenes.png" alt="Behind The Scenes">
+                    </td>
+                    <td>
+                        <h3>Behind The Scenes</h3>
+                        </p>A real estate mogul ronke freely shares her wealth with people who take advantage of her, until a crisis forces her to re-examine her generosity.</p>
+                    </td>
+                    <td>
+                        <input type="number" class="qty" min="1" max="10" value="1">
+                    </td>
+                    <td class="price" data-price="32000">
+                        <h4>&#8358;32,000</h4>
+                    </td>
+                    <td class="total center">
+                       <h4>&#8358;32,000</h4>
+                    </td>                     
+                    <td>
+                        <button class="deletebtn" onclick="removeItem(this);">X</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4">
+                        <h4 class="pcode">Promo Code</h4>
+                        <input type="text" name="promocode" id="promocode" placeholder="ABC" />
+                    </td>
+                    <td class="center">
+                        <h4>Discount</h4>
+                        <p id="discount">20%</p>
+                    </td>
+                    <td class="center">
+                        <h4>Total price</h4>
+                        <p id="grandTotal">&#8358;96,000</p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4">
+
+                    </td>
+                    <td>
+                        <button class="buy-ticket-btn">Back To Movie Page</button>
+                    </td>
+                    <td>
+                        <a href="checkout.html">
+                               <button  class="checkout_button buy-ticket-btn">Proceed To Checkout</button>
+                        </a>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+<footer>
+    <h3 class="footer-section">© 2026 CINE FLOW Cinema. All Rights Reserved.</h3> 
+</footer>
+
+
+<script src="script/book.js"></script>
+</body>
+</html>

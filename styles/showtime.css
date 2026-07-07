@@ -1,0 +1,208 @@
+*{
+         margin:0;
+         padding:0;
+         box-sizing:border-box;
+         text-decoration: none;
+    }
+
+    body{
+        font-family:'Lucida Sans', 'Lucida Sans Regular',
+         'Lucida Grande', 'Lucida Sans Unicode', 
+         Geneva, Verdana, sans-serif;
+         color:white;
+    }
+
+    .header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* border: 1px solid black; */
+    }
+
+    .cinema-image{
+        width: 270px;
+        height: 100px;
+        margin: 10px auto;
+    }
+
+    .cinema-name{
+         /*background-color: yellow;*/
+         color: black;
+    }
+
+    .social-media-logos{
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+    }
+
+    .logos{
+        /*background-color: black;*/
+        margin: 10px;
+    }
+
+    .navgation-bars{
+        display: flex;
+        background-color: black;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        height: 50px;
+        color: white;
+    }
+
+    .nav-bars a{
+        color: white;
+        margin: 0 40px 0 40px;
+    }
+
+    .nav-bars a:hover{
+        border: 2px solid white;
+        padding: 12px 15px 12px 15px;;
+        background-color: white;
+        color: black;
+        /* border-radius: 40px; */
+        margin: 0 40px 0 40px;
+    }
+
+
+
+
+/* HERO SECTION */
+
+.hero{
+    height:300px;
+    background: black;
+    /* url('images/cinema-bg.jpg'); */
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+    color:white;
+}
+
+
+/* SHOWTIME SECTION */
+
+.showtime-container{
+    width:90%;
+    margin: 10px auto;
+    padding:50px 20px;
+    background-color:  black;
+    display:grid;
+    
+    /* grid-template-columns:1fr 1fr 1fr; */
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    gap:30px;
+}
+
+
+/* MOVIE CARD */
+
+.movie-card{
+    background: rgba(20, 19, 19, 0.81);
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(20, 19, 19, 0.81);
+    transition:0.3s;
+}
+
+.movie-card:hover{
+    transform:translateY(-10px);
+}
+
+.movie-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.movie-info{
+    padding:20px;
+}
+
+.movie-info h2{
+    margin-bottom:10px;
+}
+
+.movie-info p{
+    color:#bbb;
+    margin-bottom:20px;
+}
+
+
+/* SHOWTIMES */
+
+.times{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.times span{
+    background: rgba(20, 19, 19, 0.81);
+    padding:10px 15px;
+    border-radius:5px;
+    border:1px solid white;
+}
+
+
+/* BUTTON */
+
+.movie-info button{
+    width:100%;
+    padding:12px;
+    background: white;
+    color:black;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.movie-info button:hover{
+    transform:translateY(-8px);
+}
+
+.footer-section{
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    text-align: center;
+    background-color: black;
+    color: white;
+    height:60px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+}

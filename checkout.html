@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout page</title>
+
+<link rel="stylesheet" href="styles/checkout.css">
+
+</head>
+<body>
+
+ <!-- Header section for the cinema -->
+ <header class="header">
+        <div>
+           <img  class="cinema-image" src="images/Cinema Logo.png" alt="cinemalogo">
+        </div>
+        <div class="cinema-name">
+            <h1>CINE FLOW</h1>
+        </div>
+        <div class="logos">
+            <img class="social-media-logos" src="images/Black_Ig (2).jpg" alt="facebookLogo">
+            <img class="social-media-logos" src="images/Black_Ig (3).jpg" alt="instagramLogo">
+            <img class="social-media-logos" src="images/Black_Ig (4).jpg" alt="twitterLogo">
+            <img class="social-media-logos" src="images/Black_Ig (5).jpg" alt="linkedIn">
+        </div>
+    </header>
+
+
+   <!-- Navigation bars section for the cinema -->
+   <nav class="navgation-bars">
+        <div class="nav-bars"><a href="index.html">Home</a></div>
+        <div class="nav-bars"><a href="movies.html">Movies</a></div>
+        <div class="nav-bars"><a href="about.html">About</a></div>
+        <div class="nav-bars"><a href="show.html">Showtime</a></div>
+        <div class="nav-bars"><a href="contact.html">Contact Us</a></div>
+    </nav>
+
+    <!-- Checkout page section -->
+    <section class="movie-header">
+            <div class="movie-text">
+                <h1>CHECKOUT PAGE</h1>
+            </div>
+    </section>
+
+<!-- Checkout Container -->
+<div class="checkout-container">
+
+    <!-- Billing Address -->
+    <div class="card">
+        <h3>Billing Address</h3>
+
+        <label for="fname">Firstname</label>
+        <input type="text" id="fname" placeholder="Firstname">
+
+        <label for="lname">Lastname</label>
+        <input type="text" id="lname" placeholder="Lastname">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Email">
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <label for="address">Address</label>
+        <textarea id="address" placeholder="Address"></textarea>
+
+        <div class="row">
+            <div>
+                <label>State</label>
+                <select>
+                    <option>-- Select State --</option>
+                    <option>Lagos</option>
+                    <option>Abuja</option>
+                    <option>Ogun</option>
+                </select>
+            </div>
+
+            <div>
+                <label>City</label>
+                <select>
+                    <option>-- Select City --</option>
+                    <option>Ikeja</option>
+                    <option>Lekki</option>
+                    <option>Yaba</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- <label class="checkbox">
+            <input type="checkbox" >
+            Shipping address same as billing
+        </label> -->
+    </div>
+
+    <!-- Payment -->
+    <div class="card">
+        <h3>Payment</h3>
+
+        <h4>Accepted Cards</h4>
+
+        <div class="bank-cards">
+            <img class="cards" src="images/verve card.jpg" alt="Verve Card">
+            <img class="cards" src="images/visa card.jpg" alt="Visa Card">
+            <img class="cards" src="images/master card.jpg" alt="MasterCard">
+            <img class="cards" src="images/American express.jpg" alt="American Express">
+
+        </div>
+
+        <label for="fname">Name On Card</label>
+        <input type="text" id="cardName" placeholder="Enter the name on card">
+
+        <label for="fname">Card Number</label>
+        <input type="text" id="cardNumber" placeholder="Enter Card number">
+
+        <div class="row">
+            <div>
+            <label>Exp Month</label>
+            <input type="month" id="expMonth" placeholder="mm/yyyy">
+            </div>
+            <div>
+            <label>Exp Year</label>
+            <input type="text" id="expYear" placeholder="2026">
+            </div>   
+        </div>
+            
+        <label>CVV</label>
+        <input type="password" id="cvv" placeholder="CVV">
+    </div>
+
+    <!-- Order Summary -->
+    <div class="card">
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+            <span>Sub Total</span>
+            <input type="text" id="grandTotal" value="₦5,000">
+        </div>
+
+        <div class="summary-row">
+            <span>Tax</span>
+            <input type="text" value="500" readonly>
+        </div>
+
+        <div class="summary-row">
+            <span>Discount</span>
+            <input type="text" value="20% Discount" readonly>
+        </div>
+
+        <!-- <div class="summary-row">
+            <span>Shipping Amount</span>
+            <input type="text" value="₦5,000">
+        </div> -->
+
+        <h3>Overall Total Amount <span>₦5000</span></h3>
+
+        <table>
+            <tr>
+                <td>Sub Total</td>
+                <td>5,000</td>
+            </tr>
+            <tr>
+                <td>Tax</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Discount</td>
+                <td>-10000</td>
+            </tr>
+            <tr class="final-total">
+                <td>Total Amount</td>
+                <td>₦5000</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+<div class="payment-btn">
+    <a href="payment-successful.html">
+    <button id="payBtn">Proceed to Payment</button>
+    </a>
+</div>
+
+<!-- newsletter section -->
+<section class="newsletter">
+        <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+        <h3>Stay up to date with our Newsletter. Never miss an update</h3>
+        <div>
+            <input type="email" name="email" id="newsletterEmail" placeholder="Enter your email">
+            <button class="subscribe">SUBSCRIBE</button>
+        </div>
+    </section>
+
+<!-- Footer -->
+<footer>
+    <h3 class="footer-section">© 2026 CINE FLOW Cinema. All Rights Reserved.</h3> 
+</footer>
+
+<script src="script/checkout.js"></script>
+<script src="script/book.js"></script>
+</body>
+</html>
